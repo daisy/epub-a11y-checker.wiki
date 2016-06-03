@@ -3,7 +3,7 @@
 ## Overview
 
 The DAISY Consortium is initiating a project to develop an accessibility checking tool for EPUB content, under the [Accessibility Baseline](http://www.daisy.org/baseline) initiative. This page describes the requirements for the tool.
-The objective is to develop a tool to enable the publishers and service providers  in implementing the accessibility baseline specifications, and to enable distributors and consumers like procurement centers etc. to check the accessibility claims of the publications.
+The objective is to develop a tool to enable the publishers and service providers  in implementing the accessibility baseline specifications, and to enable distributors and consumers (like procurement centers etc.) to check the accessibility claims of the publications.
 
 ### What this tool will do
 
@@ -15,7 +15,7 @@ The tool will be usable as-is, or can be integrated as a third-party tool in bro
 
 It is impossible to perform a good evaluation of accessibility requirements in a fully-automated manner. Many criterias require human judgement and manual inspection. Therefore, the tool does not claim to be a yes/no validator, but rather intends to be used as an aid in the evaluation process, providing adequate guidance to the human operator, for drastically reducing the man hours invested in accessibility checking.
 
-The tool itself will not perform any change to the evaluated content, it is not intended to be used as an authoring tool or a remediator tool, or a tool to repair inaccessible content.
+The tool itself will not perform any change to the evaluated content, it is not intended to be used as an authoring/remediator tool or a tool to repair inaccessible content.
 
 All the checks will be run in a fully-automated manner. The first version of the tool will not be interactive, but will still allow the development of semi-automated checks where a human is asked to manually inspect the content to complete the evaluation.
 
@@ -71,14 +71,14 @@ The output must be available in a documented machine-readable format (likely in 
  
 The EPUB accessibility checker will include various checks:
 
- * seamlessly integrates all the EpubCheck checks
+ * seamlessly integrates all the EpubCheck checks, which will allow users to use only one tool for both accessibility checking and EPUB validation
  * automated WCAG tests (likely based on the work of the [Auto WCAG CG](https://www.w3.org/community/auto-wcag/))
  * extra EPUB-specific accessibility tests (following the requirements of the [EPUB Accessibility](http://www.idpf.org/epub/latest/accessibility) specification)
  * check the presence of correct accessibility metadata
  * evaluate the structure of SMIL Media Overlays
  * check the rules related to page markers
 
-The evaluation engine will be designed to enable the development of interactive steps. When both automated and semi-automated checks are available, the tool can be configured so that fully-automated tests can be run (for instance to automatically filter out inaccessible content).
+The evaluation engine will be designed to enable the development of interactive steps. When both automated and semi-automated checks are available, the tool can be configured so that fully-automated tests can be run (for instance to automatically filter out content with poor accessibility, before the content goes to human assistive testing stage).
 
  
 ### Configurability
