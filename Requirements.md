@@ -13,9 +13,9 @@ The tool will be usable as-is, or can be integrated as a third-party tool in bro
 
 ### What this tool will not do
 
-It is impossible to perform a good evaluation of accessibility requirements in a fully-automated manner. Many criterias require human judgement and manual inspection. Therfore, the tool does not claim to be a yes/no validator, but rather intends to be used as an aid in the evaluation process.
+It is impossible to perform a good evaluation of accessibility requirements in a fully-automated manner. Many criterias require human judgement and manual inspection. Therefore, the tool does not claim to be a yes/no validator, but rather intends to be used as an aid in the evaluation process, providing adequate guidance to the human operator, for drastically reducing the man hours invested in accessibility checking.
 
-The tool itself will not perform any change to the evaluated content, it is not intended to be used as an authoring tool, or to repair inaccessible content.
+The tool itself will not perform any change to the evaluated content, it is not intended to be used as an authoring tool or a remediator tool, or a tool to repair inaccessible content.
 
 All the checks will be run in a fully-automated manner. The first version of the tool will not be interactive, but will still allow the development of semi-automated checks where a human is asked to manually inspect the content to complete the evaluation.
 
