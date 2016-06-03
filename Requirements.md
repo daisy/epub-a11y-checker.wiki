@@ -3,6 +3,7 @@
 ## Overview
 
 The DAISY Consortium is initiating a project to develop an accessibility checking tool for EPUB content, under the [Accessibility Baseline](http://www.daisy.org/baseline) initiative. This page describes the requirements for the tool.
+
 The objective is to develop a tool to enable the publishers and service providers  in implementing the accessibility baseline specifications, and to enable distributors and consumers (like procurement centers etc.) to check the accessibility claims of the publications.
 
 ### What this tool will do
