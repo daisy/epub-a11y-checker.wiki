@@ -66,7 +66,9 @@ Issues can be of several natures:
 Accessibility Metadata recommendations
  * Provide recommendations for missing or incorrect accessibility metadata to the extent possible.
  
-The output must be available in a documented machine-readable format (likely in JSON).
+The output must be available in the following formats:
+ * a documented machine-readable format (likely in JSON).
+ * A user friendly format for the human  operator.
 
 ### Checks
  
