@@ -14,13 +14,13 @@ The tool will be usable as-is, or can be integrated as a third-party tool in bro
 
 ### What this tool will not do
 
-It is impossible to perform a good evaluation of accessibility requirements in a fully-automated manner. Many criterias require human judgement and manual inspection. Therefore, the tool does not claim to be a yes/no validator, but rather intends to be used as an aid in the evaluation process, providing adequate guidance to the human operator, for drastically reducing the man hours invested in accessibility checking.
+It is impossible to perform a good evaluation of accessibility requirements in a fully-automated manner. Many criteria require human judgement and manual inspection. Therefore, the tool does not claim to be a yes/no validator, but rather intends to be used as an aid in the evaluation process, providing adequate guidance to the human operator, for drastically reducing the man hours invested in accessibility checking.
 
 The tool itself will not perform any change to the evaluated content, it is not intended to be used as an authoring/remediator tool or a tool to repair inaccessible content.
 
 All the checks will be run in a fully-automated manner. The first version of the tool will not be interactive, but will still allow the development of semi-automated checks where a human is asked to manually inspect the content to complete the evaluation.
 
-The tool will not be able to analyse DRM-protected content.
+The tool will not be able to analyse DRM-protected or encrypted content.
 
 ## Requirements
 
@@ -40,7 +40,7 @@ Depending on further resources and contribution parternships, we may also develo
  
 The EPUB accessibility checker can check:
  
- * a packaged EPUB publication (if not protected by DRM)
+ * a packaged EPUB publication 
  * an expanded EPUB directory
  * single EPUB Content Documents (like individual HTML content documents)
  
@@ -96,7 +96,7 @@ The tool must be configurable to allow:
  
 The architecture must make it easy to implement new checks, for instance via API hooks or a module system
  
-### Runtime environment
+### Run time environment
  
 The accessibility checker must evaluate the DOM of Content Documents, as manipulated by a browser or RS environment.
  
