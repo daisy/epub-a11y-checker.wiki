@@ -91,7 +91,7 @@ The evaluation engine will be designed to enable the development of interactive 
  
 The tool must be configurable to allow:
  * changing the severity level of each check (e.g. moving an A-level check to AA)
- * selecting the list of checks to be runned (resp. ignored)
+ * selecting the list of checks to be run (resp. ignored)
  * setting the level of details (for instance "report only the first 3 occurences of failures to a given criterion", "report all the checks, even successful ones").
  * Automated tests module to reject publications with poor accessibility, before moving to stage of human-assisted testing
  
