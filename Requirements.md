@@ -4,11 +4,13 @@
 
 The DAISY Consortium is initiating a project to develop an accessibility checking tool for EPUB content, under the [Accessibility Baseline](http://www.daisy.org/baseline) initiative. This page describes the requirements for the tool.
 
-The objective is to develop an open source tool to enable the publishers and service providers  in implementing the accessibility baseline specifications, and to enable distributors and consumers (like procurement centers etc.) to check the accessibility claims of the publications.
+The objective is to develop an open source tool to enable the publishers and service providers in implementing the accessibility baseline specifications, and to enable distributors and consumers (like procurement centers etc.) to check the accessibility claims of the publications.
 
 ### What this tool will do
 
-The tool is intended to be used as an aid to evaluate the accessibility of EPUB content. It is intendend to be integrated in an automated or semi-automated process, and will perform a variety of automated checks to evaluate the conformance to the [EPUB Accessibility](http://www.idpf.org/epub/latest/accessibility) specification.
+The tool will perform a variety of automated checks to assist in the evaluation of conformance to the [EPUB Accessibility](http://www.idpf.org/epub/latest/accessibility) specification. It is intended to be used only as an _aid_, and is expected to be integrated in a broader evaluation process which should also involve manual inspection.
+
+The initial version of the tool will be able to check EPUB 3 content, and check against a variety of rules defined in WCAG, ARIA, and HTML, following the versions referenced in the relevant EPUB specifications.
 
 The tool will be usable as-is, or can be integrated as a third-party tool in broader publishing workflows or authoring processes. It will be an open source project.
 
@@ -16,11 +18,13 @@ The tool will be usable as-is, or can be integrated as a third-party tool in bro
 
 It is impossible to perform a 100% complete evaluation of accessibility requirements in a fully-automated manner. Many criteria require human judgement and manual inspection. Therefore, the tool does not claim to be a yes/no validator or a certification tool, but rather intends to be used as an aid in the evaluation process, providing adequate guidance to the human operator, for drastically reducing the man hours invested in accessibility checking.
 
+In particular, the tool will not issue any accessibilty score, percentage of conformance, etc.
+
 The tool itself will not perform any change to the evaluated content, it is not intended to be used as an authoring/remediator tool or a tool to repair inaccessible content.
 
 All the checks will be run in a fully-automated manner. The first version of the tool will not be interactive, but will still allow the development of semi-automated checks where a human is asked to manually inspect the content to complete the evaluation.
 
-The tool will not be able to analyse DRM-protected or encrypted content.
+The tool will not be able to analyse encrypted content, or any other DRM-protected EPUB that cannot easily be unpackaged.
 
 ## Requirements
 
@@ -101,7 +105,7 @@ The architecture must make it easy to implement new checks, for instance via API
  
 ### Run time environment
  
-The accessibility checker must evaluate the DOM of Content Documents, as manipulated by a browser or RS environment.
+The accessibility checker must evaluate the DOM and the accessibility tree created when rendering Content Documents, as manipulated by a browser or RS environment.
  
 Is possible, the accessibility checker should be adaptable to several browser engines or reading systems.
  
